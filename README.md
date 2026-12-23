@@ -2,6 +2,10 @@
 
 PhoneWell is an AI-powered web application that predicts phone addiction levels using an Artificial Neural Network (ANN).
 
+## 🚀 Live Demo
+
+[Open PhoneWell](https://phonewell-raviguna901.streamlit.app)
+
 ## Project Overview
 
 The application analyzes phone usage patterns, lifestyle habits, and personal information to estimate a phone addiction score on a scale of 1–10.
